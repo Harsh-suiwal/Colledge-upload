@@ -9,6 +9,13 @@ app.get("/login", (req, res) => {
     res.sendFile(path.join(__dirname, "views", "login.html"));
 });
 
+app.get("/", (req, res) => {
+    res.sendFile(path.join(__dirname, "views", "homepage.html"));
+});
+
+app.get("/profile", (req, res) => {
+    res.sendFile(path.join(__dirname, "views", "profile.html"));
+})
 
 app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
