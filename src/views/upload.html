@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Notes</title>
+
+    <link rel="stylesheet" href="./css/upload.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">📚 NotesPortal</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/subjects">Subjects</a>
+            <a href="/upload">Upload</a>
+            <a href="/profile">Profile</a>
+            <a href="/login"> Login</a>
+        </div>
+    </nav>
+
+    <div class="upload-container">
+
+        <h1>Upload Notes</h1>
+
+        <form id="uploadForm">
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Note Title"
+                required
+            >
+
+            <select id="subject">
+                <option>DSA</option>
+                <option>DBMS</option>
+                <option>Operating Systems</option>
+                <option>Computer Networks</option>
+            </select>
+
+            <textarea
+                id="description"
+                placeholder="Description..."
+                rows="6"
+            ></textarea>
+
+            <input
+                type="file"
+                id="noteFile"
+                accept=".pdf,.doc,.docx,.ppt,.pptx"
+                required
+            >
+
+            <button type="submit">
+                Upload Note
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="./js/upload.js"></script>
+</body>
+</html>

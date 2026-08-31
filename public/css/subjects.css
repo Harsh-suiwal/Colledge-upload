@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f8fafc;
+}
+
+.navbar{
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 8%;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#334155;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+}
+
+.hero h1{
+    margin-bottom:20px;
+}
+
+.hero input{
+    width:100%;
+    max-width:500px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+}
+
+.subjects-grid{
+    padding:50px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.subject-card{
+    background:white;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.subject-card h2{
+    margin-bottom:10px;
+}
+
+.subject-card p{
+    color:#64748b;
+    margin-bottom:15px;
+}
+
+.subject-card button{
+    border:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 16px;
+    border-radius:10px;
+    cursor:pointer;
+}
