@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+
+    <link rel="stylesheet" href="./css/profile.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">📚 NotesPortal</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/subjects">Subjects</a>
+            <a href="/upload">Upload</a>
+            <a href="/profile">Profile</a>
+        </div>
+    </nav>
+
+    <main class="profile-container">
+
+        <section class="profile-card">
+
+            <div class="avatar-section">
+                <img
+                    src="https://ui-avatars.com/api/?name=Student&background=2563eb&color=fff&size=256"
+                    alt="Profile Avatar"
+                    class="avatar"
+                >
+
+                <button id="changeAvatarBtn">
+                    Change Photo
+                </button>
+            </div>
+
+            <div class="profile-info">
+
+                <h1 id="username">Harsh</h1>
+
+                <p class="email">
+                    harsh@example.com
+                </p>
+
+                <p class="college">
+                    B.Tech CSE • 3rd Semester
+                </p>
+
+                <button id="editProfileBtn" class="primary-btn">
+                    Edit Profile
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="stats-section">
+
+            <div class="stat-card">
+                <h2>24</h2>
+                <p>Notes Uploaded</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>1,820</h2>
+                <p>Total Downloads</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>4.8 ⭐</h2>
+                <p>Average Rating</p>
+            </div>
+
+        </section>
+
+        <section class="uploads-section">
+
+            <div class="section-header">
+                <h2>My Uploads</h2>
+            </div>
+
+            <div class="notes-grid">
+
+                <div class="note-card">
+                    <h3>DBMS Unit 3 Notes</h3>
+                    <p>Uploaded 5 days ago</p>
+                    <button>View</button>
+                </div>
+
+                <div class="note-card">
+                    <h3>DSA Cheatsheet</h3>
+                    <p>Uploaded 2 weeks ago</p>
+                    <button>View</button>
+                </div>
+
+                <div class="note-card">
+                    <h3>CN Midsem Notes</h3>
+                    <p>Uploaded 1 month ago</p>
+                    <button>View</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="account-actions">
+
+            <button class="danger-btn" id="logoutBtn">
+                Log Out
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="./js/profile.js"></script>
+
+</body>
+</html>

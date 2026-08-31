@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+/* Navbar */
+
+.navbar{
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.logo{
+    font-size:1.3rem;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+}
+
+/* Profile */
+
+.profile-container{
+    max-width:1200px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+.profile-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    display:flex;
+    gap:40px;
+    align-items:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.avatar{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.avatar-section{
+    text-align:center;
+}
+
+.avatar-section button{
+    margin-top:15px;
+}
+
+.profile-info h1{
+    font-size:2rem;
+    margin-bottom:8px;
+}
+
+.email,
+.college{
+    color:#64748b;
+    margin-bottom:10px;
+}
+
+.primary-btn{
+    margin-top:15px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* Stats */
+
+.stats-section{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.stat-card{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:16px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.stat-card h2{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+/* Uploads */
+
+.uploads-section{
+    margin-top:40px;
+}
+
+.section-header{
+    margin-bottom:20px;
+}
+
+.notes-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.note-card{
+    background:white;
+    border-radius:16px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.note-card h3{
+    margin-bottom:10px;
+}
+
+.note-card p{
+    margin-bottom:15px;
+    color:#64748b;
+}
+
+.note-card button{
+    border:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* Logout */
+
+.account-actions{
+    margin-top:40px;
+    text-align:center;
+}
+
+.danger-btn{
+    border:none;
+    background:#dc2626;
+    color:white;
+    padding:14px 30px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .profile-card{
+        flex-direction:column;
+        text-align:center;
+    }
+}
